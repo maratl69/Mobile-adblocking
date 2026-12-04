@@ -5,12 +5,12 @@
 
 ! --- Source: https://filters.adtidy.org/extension/ublock/filters/11.txt ---
 ![Adblock Plus 2.0]
-! Checksum: 1W5g0JgWDJ6z+UJMH2xT+g
-! Diff-Path: ../patches/11/11-s-1796321661-3600.patch
+! Checksum: N9pnqJpLBhsHzXRc/4l4ug
+! Diff-Path: ../patches/11/11-s-1796375597-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.73.85
-! TimeUpdated: 2026-12-03T18:11:46+00:00
+! Version: 2.0.73.87
+! TimeUpdated: 2026-12-04T09:10:04+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2302,8 +2302,6 @@ m.veporn.net#@#.advertisment
 m.veporn.net#@##topAds
 ! https://forum.adguard.com/index.php?threads/16893/
 @@||g.doubleclick.net/gpt/pubads_impl_$script,domain=ukr.net
-! https://github.com/AdguardTeam/AdguardFilters/issues/3492
-@@||b.marfeel.com/statics/marfeel/gardac.js$domain=applesencia.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/3451
 @@||forums.windowscentral.com^$script,~3p
 ! https://github.com/AdguardTeam/AdguardFilters/issues/3310
@@ -2456,6 +2454,9 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+dailyshincho.jp###overlay_block
+hotosena.com##div[id^="profitx-fixed-bottom-"]
+fitbook.de###banner_btf
 xnxx-ru.com###site-nav > a[target="_blank"]
 momon-ga.com##div[id^="vx_area_"]
 nv.ua##.mobile-top-branding
@@ -3504,7 +3505,6 @@ op.gg###opgg-video
 sportskeeda.com##.stickyarticlead
 lastampa.it###editorial-Top
 webtekno.com##.sidebar-mosts__item__sponsor:not(#style_important)
-xsharings.com##.mobile-nav-tabs > a[target="_blank"]
 pons.com##.ad_topslot
 umanity.jp##.sp_big_banner_bottom
 spread-sports.jp##.article-header > p[style^="display: block; text-align: center; color"]
@@ -15501,7 +15501,7 @@ funradio.fr##+js(trusted-set, getUserConsentStatus, json:{"dailymotion":true}, a
 
 ! --- Source: https://raw.githubusercontent.com/ublockorigin/uassetscdn/refs/heads/main/filters/quick-fixes.txt ---
 ! Title: uBlock₀ filters – Quick fixes
-! Last modified: Sun, 29 Nov 2026 05:46:03 +0000
+! Last modified: Fri, 04 Dec 2026 03:45:44 +0000
 ! Expires: 8 hours
 ! Description: Immediate, temporary filters to fix websites
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -15666,12 +15666,12 @@ web.facebook.com,www.facebook.com##+js(trusted-prevent-dom-bypass, Element.proto
 
 ! https://github.com/uBlockOrigin/uAssets/issues/24745 - https://voe.sx/e/2z9smej3tebe
 ! VOE sites
-||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=caseyseemavoid.com,important
-caseyseemavoid.com##+js(nowoif)
-caseyseemavoid.com##+js(set, console.clear, undefined)
-caseyseemavoid.com##+js(acs, globalThis, break;case)
-caseyseemavoid.com##+js(acs, WebAssembly, atob)
-||caseyseemavoid.com^$badfilter
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=loritrainingstate.com,important
+loritrainingstate.com##+js(nowoif)
+loritrainingstate.com##+js(set, console.clear, undefined)
+loritrainingstate.com##+js(acs, globalThis, break;case)
+loritrainingstate.com##+js(acs, WebAssembly, atob)
+||loritrainingstate.com^$badfilter
 
 ! next-episode .net
 !next-episode.net##+js(rmnt, script, '/[\s\S]{0,}head[\s\S]{1900,}/')
@@ -16065,6 +16065,7 @@ elektroda.pl##.ad-resize.container:style(padding:0 !important)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/233289
 /?yaab_go=$doc,uritransform=/\?yaab_go=.+//,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com
 /?catalog_visit=$doc,uritransform=/\?catalog_visit=.+//,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com
+genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#@#a:not(.yrss-list__a):matches-attr("href"="/^.{100,}/")
 
 ! https://github.com/uBlockOrigin/uAssets/pull/34750
 ligainsider.de##+js(trusted-replace-argument, document.getElementById, 0, '', condition, /^wall-backdrop$/)
