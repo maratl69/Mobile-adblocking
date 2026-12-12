@@ -5,12 +5,12 @@
 
 ! --- Source: https://filters.adtidy.org/extension/ublock/filters/11.txt ---
 ![Adblock Plus 2.0]
-! Checksum: mjaySLfLnp5FaVcp06dqDw
-! Diff-Path: ../patches/11/11-s-1796929909-3600.patch
+! Checksum: jN8adzxHXwLgb9SScdCNnw
+! Diff-Path: ../patches/11/11-s-1796998346-3600.patch
 ! Title: AdGuard Mobile Ads filter
 ! Description: Filter for all known mobile ad networks. Useful for mobile devices.
-! Version: 2.0.74.3
-! TimeUpdated: 2026-12-10T19:09:13+00:00
+! Version: 2.0.74.4
+! TimeUpdated: 2026-12-11T14:10:47+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3464,7 +3464,7 @@ jaxon.gg##span.pointer[data-code]
 jaxon.gg##.col-xl-4:has(> div > span.pointer[data-code])
 mtgsalvation.com##.post-mobile-ad
 clickpetroleoegas.com.br##.cpg-pub
-hpjav.in,book18.fans,nyahentai.*,asmr18.fans,jav.direct,openload.mov,doujinantena.net,doujinantena.top,javmix.tv##.home-h:has(+ div[style^="margin: -12px -1"] > div[style^="max-width: 1"][style*="height"][style*="margin: 0 auto"])
+hpjav.in,book18.fans,nyahentai.*,asmr18.fans,jav.direct,openload.mov,doujinantena.net,javmix.tv##.home-h:has(+ div[style^="margin: -12px -1"] > div[style^="max-width: 1"][style*="height"][style*="margin: 0 auto"])
 wear.jp##.xl\:block + div.bg-gray-200.py-\[10px\]
 tarnkappe.info##.mobile-only:has(> .interscroller-wrapper:only-child)
 gallery.123telugu.com##.mobile-only-ad
@@ -8154,7 +8154,7 @@ nordbayern.de##div[id*="-mobile-ad-"]
 m.ynet.co.il##div[id^="GoogleAdStrip"]
 xda-developers.com##div[id^="edit"][class="postbit-wrapper "] > div[style="margin:10px 0;min-height:250px;max-height:250px;overflow:hidden;"]
 piluli.ru##div[id^="medads_banner"]
-doujinantena.net,doujinantena.top##div[style*="width: 300px; height: 250px;"]
+doujinantena.net##div[style*="width: 300px; height: 250px;"]
 sports.ru##iframe[src^="http://www.sports.ru/desktop/special"]
 livestrong.com##section[class*="js-mobile_adsense"]
 pornhd.com##ul.thumbs.inside-row > li:not([data-thumbindexes])
@@ -9418,7 +9418,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_mobile
 
 ! --- Source: https://raw.githubusercontent.com/ublockorigin/uassetscdn/refs/heads/main/filters/unbreak.txt ---
 ! Title: uBlock filters – Unbreak
-! Last modified: Thu, 10 Dec 2026 05:36:52 +0000
+! Last modified: Fri, 11 Dec 2026 11:08:37 +0000
 ! Expires: 5 days
 ! Description: Filters optimized for uBlock Origin, to unbreak sites broken as a result of 3rd-party filter lists enabled by default.
 ! Homepage: https://github.com/uBlockOrigin/uAssets
@@ -15514,10 +15514,13 @@ funradio.fr##+js(trusted-set, getUserConsentStatus, json:{"dailymotion":true}, a
 ! https://github.com/uBlockOrigin/uAssets/issues/35756
 firstinspires.org##+js(set, googleAnalytics, noopFunc)
 
+! https://github.com/uBlockOrigin/uAssets/issues/35553
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=ekstrabladet.dk
+
 
 ! --- Source: https://raw.githubusercontent.com/ublockorigin/uassetscdn/refs/heads/main/filters/quick-fixes.txt ---
 ! Title: uBlock₀ filters – Quick fixes
-! Last modified: Sat, 05 Dec 2026 23:49:34 +0000
+! Last modified: Fri, 11 Dec 2026 13:49:05 +0000
 ! Expires: 8 hours
 ! Description: Immediate, temporary filters to fix websites
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -15682,12 +15685,12 @@ web.facebook.com,www.facebook.com##+js(trusted-prevent-dom-bypass, Element.proto
 
 ! https://github.com/uBlockOrigin/uAssets/issues/24745 - https://voe.sx/e/2z9smej3tebe
 ! VOE sites
-||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=loritrainingstate.com,important
-loritrainingstate.com##+js(nowoif)
-loritrainingstate.com##+js(set, console.clear, undefined)
-loritrainingstate.com##+js(acs, globalThis, break;case)
-loritrainingstate.com##+js(acs, WebAssembly, atob)
-||loritrainingstate.com^$badfilter
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=juliaeachsomeone.com,important
+juliaeachsomeone.com##+js(nowoif)
+juliaeachsomeone.com##+js(set, console.clear, undefined)
+juliaeachsomeone.com##+js(acs, globalThis, break;case)
+juliaeachsomeone.com##+js(acs, WebAssembly, atob)
+||juliaeachsomeone.com^$badfilter
 
 ! next-episode .net
 !next-episode.net##+js(rmnt, script, '/[\s\S]{0,}head[\s\S]{1900,}/')
@@ -16096,9 +16099,6 @@ iplookup.flagfox.net##.adsbygoogle
 
 ! https://github.com/uBlockOrigin/uAssets/issues/25273#issuecomment-6821014851
 ||api.community.fox.com/*/metrics$badfilter
-
-! https://github.com/AdguardTeam/AdguardFilters/commit/54fc8a5322648887653b2ae3bac40d4262d6cfd9
-momon-ga.com#@#.pop--excl:has(div[id*="_ad"])
 
 
 ! --- Source: https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt ---
