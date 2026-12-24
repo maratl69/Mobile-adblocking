@@ -15561,7 +15561,7 @@ firstinspires.org##+js(set, googleAnalytics, noopFunc)
 
 ! --- Source: https://raw.githubusercontent.com/ublockorigin/uassetscdn/refs/heads/main/filters/quick-fixes.txt ---
 ! Title: uBlock₀ filters – Quick fixes
-! Last modified: Wed, 23 Dec 2026 03:13:29 +0000
+! Last modified: Thu, 24 Dec 2026 09:54:04 +0000
 ! Expires: 8 hours
 ! Description: Immediate, temporary filters to fix websites
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -16317,6 +16317,10 @@ pinterest.com##+js(trusted-rpnt, script, requestAnimationFrame(function(), /*sta
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249859
 ||adwell.app^$3p,badfilter
 ||adwell.app/sdk.js
+
+! https://github.com/uBlockOrigin/uAssets/issues/36020
+@@||plicy.net^$ghide
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,from=plicy.net
 
 
 ! --- Source: https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt ---
